@@ -26,7 +26,6 @@ checkElement!.addEventListener("click", async () => {
 	};
 });
 
-let gLocation: GeolocationPosition;
 
 function handlePermissionsState(state: PermissionState) {
 	switch (state) {
@@ -60,7 +59,6 @@ export function getLocation() {
 	geolocation.getCurrentPosition(
 		(l) => {
 			console.log("success");
-			gLocation = l;
 			showLocationOnMap(l.coords.latitude, l.coords.longitude);
 			appendLogLines(prettyPrintJson(l));
 		},
