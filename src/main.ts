@@ -1,4 +1,6 @@
 import { setupCounter } from "./counter.ts";
+import "./script/permission.ts"
+import "./script/maps.ts"
 
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
   <div>
